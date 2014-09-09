@@ -2,12 +2,6 @@
 
 Every resource should have a class, subclassed from `Resource`. This class should override the public variables `resourceType` and `persistentAttributes`.
 
-## Attributes to override
-attribute | explanation
-----|------|----
-resourceType | The `resourceType` should return the type of resource in plural form. A post resource could have the resource type: `posts` for example. This type is (among other things) used to create the URL where the resource can be found in the API.
-persistentAttributes | The `persistentAttributes` should return an array of attributes that must be persisted. Attributes that are not in this array are ignored when fetching and saving.
-
 ### Configuring the resource type
 Each resource is associated with one resource type, which is always in plural form. This type is (among other things) used to create the URL where the resource can be found in the API. A post resource could have the resource type: `posts`.
 
@@ -23,6 +17,9 @@ Property | A regular attribute that can be serialized by NSJSONSerialization. E.
 Date     | A NSDate attribute. These will be serialized and deserialized using ISO 8601.
 ToOne    | A to-one relationship to another resource.
 ToMany   | A to-many relationship to other resources.
+
+## Registering resources
+Each resource class must be registered using the `registerType` function. For example, registering the Post class: `spine.registerType(Post.self)`.
 
 ## Example
 ```
