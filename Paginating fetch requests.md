@@ -11,5 +11,7 @@ _NOTE: If you do not use the JSONAPI singleton, you must also pass a `JSONAPI` i
 ### Requirements
 Using the `Paginator` class requires that you [registered a Meta class](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-metadata) that implements the `Paginatable` protocol. The paginator consults the response metadata to determine the next and previous page URLs, as well as check whether it can fetch the next or previous page.
 
-### Fetching next or previous pages
+### Fetching resources
 Fetching the next or previous page can be done using the `fetchNextPage` and `fetchPreviousPage` methods. You can also jump to a specified page by setting the `currentPage` instance variable.
+
+All fetched resources will accumulate in the `fetchedResources` array. You can use this to back a UITableView datasource for example.
