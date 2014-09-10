@@ -1,3 +1,6 @@
+## Promises
+All save and delete operations are asynchronous and return futures using the `BrightFutures` futures library. This makes it easy to chain requests and respond to success or failure. See the `BrightFutures` documentation on how to use futures.
+
 ## Saving resources
 A resource can be saved by calling the `saveInBackground` function on a resource instance.
 
