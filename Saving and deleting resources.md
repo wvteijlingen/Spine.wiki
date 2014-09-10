@@ -36,8 +36,8 @@ api.saveResource(post).onSuccess { resource in
 }
 
 // Delete a resource
-api.saveResource(post).onSuccess { resources in
-    println(resources)
+api.saveResource(post).onSuccess {
+    println("Delete succesful")
 }.onFailure: { error in
     println(error)
 }
