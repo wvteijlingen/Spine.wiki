@@ -10,11 +10,10 @@ You can also use both a singleton and a separate instance. All the convenience m
 
 ### Using the singleton
 ```
-JSONAPI.sharedInstance.endPoint = "http://api.example.com/v1"
+JSONAPI.sharedInstance.baseURL = "http://api.example.com/v1"
 ```
 
 ### Without singleton
 ```
 let api = JSONAPI(baseURL: "http://api.example.com/v1")
-api.sharedInstance.endPoint = "http://api.example.com/v1"
 ```
