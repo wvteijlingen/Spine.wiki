@@ -9,11 +9,11 @@ You can also use both a singleton and a separate instance. All the convenience m
 ## Configuring the API base URL
 
 ### Using the singleton
-```
+```swift
 JSONAPI.sharedInstance.baseURL = "http://api.example.com/v1"
 ```
 
 ### Without singleton
-```
+```swift
 let api = JSONAPI(baseURL: "http://api.example.com/v1")
 ```
