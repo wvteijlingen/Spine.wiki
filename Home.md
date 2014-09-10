@@ -8,7 +8,7 @@ Welcome to the swift-json-api wiki!
 * The jsonapi `sort[TYPE]` sorting type is not supported.
 * Patch operations are not supported. Saving uses POST or PUT.
 * Primary resources in the server responses **must** be keyed by their resource type in plural form.
-* The server **must** support client side generated ids.
+* The server **must** support client generated IDs.
 
 ## Getting started
 * [Implementing and configuring the JSONAPI library](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
