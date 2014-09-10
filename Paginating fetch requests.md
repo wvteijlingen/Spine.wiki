@@ -1,0 +1,13 @@
+## Paginating a single query
+You can paginate a single query using the `limit` and `startAtPage` methods.
+
+## Using the Paginator class
+The paginator class provides a simple means of paginating and loading of additional pages.
+
+You instantiate a `Paginator` by passing it a `Query` configured to fetch the resources you need. NOTE: If you don't use the JSONAPI singleton, you must also pass a `JSONAPI` instance.
+
+### Parsing paginated results
+Using the `Paginator` class requires that you [registered a Meta class](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-metadata) that implements the `Paginatable` protocol. The paginator consults the response metadata to determine the next and previous page URLs, as well as check whether it can fetch the next or previous page.
+
+### Fetching next or previous pages
+Fetching the next or previous page can be done using the `fetchNextPage` and `fetchPreviousPage` methods. You can also jump to a specified page by setting the `currentPage` instance variable.
