@@ -5,6 +5,6 @@ Welcome to the swift-json-api wiki!
 * [Defining resources](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-resources)
 
 ## Using swift-json-api
-* Fetching resources
+* [Fetching resources](https://github.com/wvteijlingen/swift-json-api/wiki/Fetching-resources)
 * Saving and deleting resources
 * Paginating
