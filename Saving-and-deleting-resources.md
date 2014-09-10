@@ -41,11 +41,4 @@ api.saveResource(post).onSuccess { resources in
 }.onFailure: { error in
     println(error)
 }
-
-// Execute a query
-api.fetchResourcesForQuery(query).onSuccess {
-    println("Delete succesful")
-}.onFailure: { error in
-    println(error)
-}
 ```
