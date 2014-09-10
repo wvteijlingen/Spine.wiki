@@ -38,3 +38,45 @@ post.findRelated("author")
 let query = Query(resource: post, relationship: "author")
 query.findResources()
 ```
+
+## Fetching resources without using a singleton
+All of the above operations are convenience operations that work on a JSONAPI singleton instance. If you do not wish to use a singleton, the following functions are available on each JSONAPI instance:
+
+```swift
+let api = JSONAPI(baseURL: "http://api.example.com/v1")
+
+// Fetch a single post with ID 1 
+api.fetchResourceWithType("posts", ID: "1").onSuccess { resource in
+    println(resource)
+}.onFailure: { error in
+    println(error)
+}
+
+// Fetch the author of a post
+api.fetchResourcesForRelationship("author", ofResource: post).onSuccess { resources in
+    println(resources)
+}.onFailure: { error in
+    println(error)
+}
+
+// Execute a query
+api.fetchResourcesForQuery(query).onSuccess { resources in
+    println(resources)
+}.onFailure: { error in
+    println(error)
+}
+
+ // Save a resource
+api.saveResource(resource).onSuccess { resource in
+    println("Saving successful")
+}.onFailure: { error in
+    println("Error saving")
+}
+
+// Delete a resource
+api.deleteResource(resource).onSuccess { 
+    println("Deleting successful")
+}.onFailure: { error in
+    println("Error deleting")
+}
+```
