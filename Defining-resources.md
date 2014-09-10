@@ -19,7 +19,7 @@ ToOne    | A to-one relationship to another resource.
 ToMany   | A to-many relationship to other resources.
 
 ## Registering resources
-Each resource class must be registered using the `registerType` function. For example, registering the Post class: `spine.registerType(Post.self)`.
+Each resource class must be registered using the `registerType` function. For example, registering the Post class: `api.registerType(Post.self)`.
 
 ## Example
 ```
