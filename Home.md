@@ -9,6 +9,7 @@ Welcome to the swift-json-api wiki!
 * Patch operations are not supported. Saving uses POST or PUT.
 * Primary resources in the server responses **must** be keyed by their resource type in plural form.
 * The server **must** support client generated IDs.
+* Updating relationships will always use a PUT request and thus replacing the complete set of data. Individual adding a removing of relationships is not supported.
 
 ## Getting started
 * [Implementing and configuring the JSONAPI library](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
