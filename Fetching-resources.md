@@ -65,18 +65,4 @@ api.fetchResourcesForQuery(query).onSuccess { resources in
 }.onFailure: { error in
     println(error)
 }
-
- // Save a resource
-api.saveResource(resource).onSuccess { resource in
-    println("Saving successful")
-}.onFailure: { error in
-    println("Error saving")
-}
-
-// Delete a resource
-api.deleteResource(resource).onSuccess { 
-    println("Deleting successful")
-}.onFailure: { error in
-    println("Error deleting")
-}
 ```
