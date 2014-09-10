@@ -3,6 +3,7 @@ Welcome to the swift-json-api wiki!
 ## Getting started
 * [Implementing and configuring the JSONAPI library](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
 * [Defining resources](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-resources)
+* [Defining metadata](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-metadata)
 
 ## Using swift-json-api
 * [Fetching resources](https://github.com/wvteijlingen/swift-json-api/wiki/Fetching-resources)
