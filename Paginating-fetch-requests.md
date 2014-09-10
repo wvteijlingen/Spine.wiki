@@ -8,7 +8,7 @@ You instantiate a `Paginator` by passing it a `Query` configured to fetch the re
 
 _NOTE: If you do not use the JSONAPI singleton, you must also pass a `JSONAPI` instance._
 
-### Parsing paginated results
+### Requirements
 Using the `Paginator` class requires that you [registered a Meta class](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-metadata) that implements the `Paginatable` protocol. The paginator consults the response metadata to determine the next and previous page URLs, as well as check whether it can fetch the next or previous page.
 
 ### Fetching next or previous pages
