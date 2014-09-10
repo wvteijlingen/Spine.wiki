@@ -21,3 +21,31 @@ post.deleteInBackground().onSuccess {
     println(error)
 }
 ```
+
+## Saving and deleting without using a singleton
+All of the above operations are convenience operations that work on a JSONAPI singleton instance. If you do not wish to use a singleton, the following functions are available on each JSONAPI instance:
+
+```swift
+let api = JSONAPI(baseURL: "http://api.example.com/v1")
+
+// Save a resource
+api.saveResource(post).onSuccess { resource in
+    println("Save succesful")
+}.onFailure: { error in
+    println(error)
+}
+
+// Fetch the author of a post
+api.saveResource(post).onSuccess { resources in
+    println(resources)
+}.onFailure: { error in
+    println(error)
+}
+
+// Execute a query
+api.fetchResourcesForQuery(query).onSuccess {
+    println("Delete succesful")
+}.onFailure: { error in
+    println(error)
+}
+```
