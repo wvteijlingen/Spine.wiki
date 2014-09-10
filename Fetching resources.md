@@ -5,6 +5,8 @@ provides a simple interface for finding records of a single type through the sto
 ## Promises
 All fetch operations are asynchronous and return futures using the `BrightFutures` futures library. This makes it easy to chain requests and respond to success or failure. See the `BrightFutures` documentation on how to use futures.
 
+The returned futures contain one or multiple resources and an optional object containing metadata about the response.
+
 ## Fetching resources
 You can fetch resources by using the `find`, `findOne` and `findAll`class function of the resource class you want to fetch.
 
