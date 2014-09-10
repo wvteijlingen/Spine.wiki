@@ -2,12 +2,12 @@ The easiest way to use JSONAPI is via a singleton. JSONAPI exposes a singleton v
 
 ## Configuring the API base URL
 
-### Singleton
+### Using the singleton
 ```
 JSONAPI.sharedInstance.endPoint = "http://api.example.com/v1"
 ```
 
-### Instance
+### Without singleton
 ```
 let api = JSONAPI(baseURL: "http://api.example.com/v1")
 api.sharedInstance.endPoint = "http://api.example.com/v1"
