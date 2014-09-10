@@ -35,7 +35,7 @@ api.saveResource(post).onSuccess { resource in
     println(error)
 }
 
-// Fetch the author of a post
+// Delete a resource
 api.saveResource(post).onSuccess { resources in
     println(resources)
 }.onFailure: { error in
