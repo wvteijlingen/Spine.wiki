@@ -9,3 +9,7 @@ Welcome to the swift-json-api wiki!
 * [Fetching resources](https://github.com/wvteijlingen/swift-json-api/wiki/Fetching-resources)
 * [Saving and deleting resources](https://github.com/wvteijlingen/swift-json-api/wiki/Saving-and-deleting-resources)
 * [Paginating fetch requests](https://github.com/wvteijlingen/swift-json-api/wiki/Paginating-fetch-requests)
+
+## Advanced
+* Using a custom HTTP client
+* Understanding the Serializer
