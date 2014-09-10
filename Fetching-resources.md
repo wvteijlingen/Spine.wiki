@@ -11,9 +11,26 @@ The returned futures contain one or multiple resources and an optional object co
 You can fetch resources by using the `find`, `findOne` and `findAll`class function of the resource class you want to fetch.
 
 ```swift
-Post.findOne("1") // Fetch a single post with ID 1
-Post.find(["1", "2", "3"]) // Fetch multiple posts with IDs 1, 2, and 3
-Post.findAll() // Fetch all posts
+// Fetch a single post with ID 1
+Post.findOne("1").onSuccess { resource, meta in
+    println("Fetched resource \(resource.first!.resourceID)")
+}.onFailure: { error in
+    println(error)
+}
+
+// Fetch multiple posts with IDs 1, 2, and 3
+Post.find(["1", "2", "3"]).onSuccess { resources, meta in
+    println("Fetched \(resources.count) posts")
+}.onFailure: { error in
+    println(error)
+}
+
+// Fetch all posts
+Post.findAll().onSuccess { resources, meta in
+    println("Fetched \(resources.count) posts")
+}.onFailure: { error in
+    println(error)
+}
 ```
 
 ## Complex fetches using a Query
@@ -27,7 +44,11 @@ let query = Query(resourceType: "posts")
     .whereProperty("upvotes", greaterThanOrEqualTo: 8) // Only with 8 or more upvotes
     .whereRelationship("author", isOrContains: user) // Where the author is a given user
     
-query.findResources() // Execute the query
+query.findResources().onSuccess { resources, meta in
+    println("Fetched \(resources.count) posts")
+}.onFailure: { error in
+    println(error)
+}
 ```
 
 ## Fetching related resources
@@ -41,7 +62,11 @@ post.findRelated("author")
 
 // Using a query
 let query = Query(resource: post, relationship: "author")
-query.findResources()
+query.findResources().onSuccess { resources, meta in
+    println("Fetched \(resources.count) authors")
+}.onFailure: { error in
+    println(error)
+}
 ```
 
 ## Fetching resources without using a singleton
@@ -51,21 +76,21 @@ All of the above operations are convenience operations that work on a JSONAPI si
 let api = JSONAPI(baseURL: "http://api.example.com/v1")
 
 // Fetch a single post with ID 1 
-api.fetchResourceWithType("posts", ID: "1").onSuccess { resource in
+api.fetchResourceWithType("posts", ID: "1").onSuccess { resource, meta in
     println(resource)
 }.onFailure: { error in
     println(error)
 }
 
 // Fetch the author of a post
-api.fetchResourcesForRelationship("author", ofResource: post).onSuccess { resources in
+api.fetchResourcesForRelationship("author", ofResource: post).onSuccess { resources, meta in
     println(resources)
 }.onFailure: { error in
     println(error)
 }
 
 // Execute a query
-api.fetchResourcesForQuery(query).onSuccess { resources in
+api.fetchResourcesForQuery(query).onSuccess { resources, meta in
     println(resources)
 }.onFailure: { error in
     println(error)
