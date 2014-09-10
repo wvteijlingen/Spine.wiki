@@ -1,7 +1,14 @@
 Welcome to the swift-json-api wiki!
 
 ## Requirements and caveats
-TODO
+* Top level link templates only support interpolation using the resource ID, or the IDs of the related resources.
+* Links **must** include a `type`. Either in the resource itself or in a top level link template.
+* For sideloading to work, the server **must** support the `include` query parameter.
+* Relationship URLs of the type `<resource-name>/<resource-id>/links/<relationship-name>` are not supported.
+* The jsonapi `sort[TYPE]` sorting type is not supported.
+* Patch operations are not supported. Saving uses POST or PUT.
+* Primary resources in the server responses **must** be keyed by their resource type in plural form.
+* The server **must** support client side generated ids.
 
 ## Getting started
 * [Implementing and configuring the JSONAPI library](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
