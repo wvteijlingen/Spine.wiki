@@ -32,7 +32,7 @@ Related resources can be fetched using the `findRelated` method or using a `Quer
 // Assuming 'post' is a fetched resource, fetch its author
 
 // Using findRelated
-post.findRelated("author)
+post.findRelated("author")
 
 // Using a query
 let query = Query(resource: post, relationship: "author")
