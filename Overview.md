@@ -1,5 +1,3 @@
-Welcome to the swift-json-api wiki!
-
 ## Requirements and caveats
 * Top level link templates only support interpolation using the resource ID, or the IDs of the related resources.
 * Links **must** include a `type`. Either in the resource itself or in a top level link template.
