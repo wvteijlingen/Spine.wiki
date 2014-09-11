@@ -1,0 +1,13 @@
+**Getting started**
+* [Implementing and configuring the JSONAPI library](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
+* [Defining resources](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-resources)
+* [Defining metadata](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-metadata)
+
+**Using swift-json-api**
+* [Fetching resources](https://github.com/wvteijlingen/swift-json-api/wiki/Fetching-resources)
+* [Saving and deleting resources](https://github.com/wvteijlingen/swift-json-api/wiki/Saving-and-deleting-resources)
+* [Paginating fetch requests](https://github.com/wvteijlingen/swift-json-api/wiki/Paginating-fetch-requests)
+
+**Advanced**
+* Using a custom HTTP client
+* [Understanding the Serializer](https://github.com/wvteijlingen/swift-json-api/wiki/The-serializer)
