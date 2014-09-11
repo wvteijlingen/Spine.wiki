@@ -1,5 +1,5 @@
 **Getting started**
-* [Implementing and configuring the JSONAPI library](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
+* [Implementation and configuration](https://github.com/wvteijlingen/swift-json-api/wiki/Implementation-and-configuration)
 * [Defining resources](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-resources)
 * [Defining metadata](https://github.com/wvteijlingen/swift-json-api/wiki/Defining-metadata)
 
