@@ -29,3 +29,6 @@ After all the resources have been extracted, the following actions are performed
 7. It extracts the top level meta section using `extractMeta`.
 
 The methods `extractID `, `extractHref `, `extractAttributes `, `extractRelationships`, `extractLinks` and `extractMeta` can be overridden for custom behavior. However, in most cases it is better to override the more fine grained `extractAttribute`, `extractToOneRelationship` and `extractToManyRelationship` methods.
+
+## Class map
+Both `SerializeOperation` and `DeserializeOperation` use a `ResourceClassMap` to map resource types to `Resource` classes. The map is managed by the overarching `Serializer` class.
