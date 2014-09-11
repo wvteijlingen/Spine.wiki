@@ -23,4 +23,4 @@ Welcome to the swift-json-api wiki!
 
 ## Advanced
 * Using a custom HTTP client
-* Understanding the Serializer
+* [Understanding the Serializer](https://github.com/wvteijlingen/swift-json-api/wiki/The-serializer)
