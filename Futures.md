@@ -23,6 +23,9 @@ Post.fetchOne("1").flatMap { resource, meta -> Future<Resources, Meta?> in
     return resource.findRelated("comments")
 }.flatMap { resources, meta -> Future<Resources, Meta?> in
     return resources.first!.findRelated("author")
+}.onSuccess {resources, meta in
+    let author = resource.first as Author
+    println("Successfully loaded author")
 }.onFailure { error in
     println("Failure fetching post, comments, or author")
 }
