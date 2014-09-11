@@ -5,7 +5,7 @@ You can add success and failure callbacks using the `onSuccess` and `onError` me
 
 ```swift
 Post.fetchOne("1").onSuccess { resource, meta in
-    prinln("Success")
+    println("Success")
 }.onFailure { error in
     println(error)
 }
