@@ -1,4 +1,4 @@
-# Resource classes
+## Resource classes
 
 Every resource should have a class, subclassed from `Resource`. This class should override the public variables `resourceType` and `persistentAttributes`.
 
