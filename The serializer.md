@@ -14,3 +14,17 @@ Serializing is the process of turning the Resource instances into a JSON represe
 The methods `addID`, `addAttributes` and `addRelationships` can be overridden for custom behavior. However, in most cases it is better to override the more fine grained `addAttribute`, `addToOneRelationship` and `addToManyRelationship` methods.
 
 ## Deserializing
+Deserializing is the process of turning a JSON document into the Resource instances. It does this via a layered process that closely matches that of the serializing process. The deserializer loops through all the JSON dictionaries that need to be deserialized and performs the following actions:
+
+1. It finds and instantiates the correct class into which to deserialize the JSON.
+2. It extracts the resource ID using `extractID`.
+2. It extracts the resource href using `extractHref`.
+3. It extracts other attributes using `extractAttributes`.
+4. It extracts relationships using `extractRelationships`.
+
+After all the resources have been extracted, the following actions are performed:
+1. It resolves all the relationships using `resolveRelations`.
+2. It extracts and applies the top level links section using `extractLinks`.
+3. It extracts the top level meta section using `extractMeta`.
+
+The methods `extractID `, `extractHref `, `extractAttributes `, `extractRelationships`, `extractLinks` and `extractMeta` can be overridden for custom behavior. However, in most cases it is better to override the more fine grained `extractAttribute`, `extractToOneRelationship` and `extractToManyRelationship` methods.
