@@ -23,8 +23,9 @@ Deserializing is the process of turning a JSON document into the Resource instan
 4. It extracts relationships using `extractRelationships`.
 
 After all the resources have been extracted, the following actions are performed:
-1. It resolves all the relationships using `resolveRelations`.
-2. It extracts and applies the top level links section using `extractLinks`.
-3. It extracts the top level meta section using `extractMeta`.
+
+5. It resolves all the relationships using `resolveRelations`.
+6. It extracts and applies the top level links section using `extractLinks`.
+7. It extracts the top level meta section using `extractMeta`.
 
 The methods `extractID `, `extractHref `, `extractAttributes `, `extractRelationships`, `extractLinks` and `extractMeta` can be overridden for custom behavior. However, in most cases it is better to override the more fine grained `extractAttribute`, `extractToOneRelationship` and `extractToManyRelationship` methods.
