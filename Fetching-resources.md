@@ -3,7 +3,7 @@ Swift-json-api exposes a simple interface for fetching resources of a single res
 provides a simple interface for finding records of a single type through the store object's find method. Internally, the store uses find, findAll, and findQuery based on the supplied arguments.
 
 ## Promises
-All fetch operations are asynchronous and return futures using the [BrightFutures](https://github.com/Thomvis/BrightFutures) futures library. This makes it easy to chain requests and respond to success or failure. See the `BrightFutures` documentation on how to use futures.
+All fetch operations are asynchronous and return [futures](https://github.com/wvteijlingen/swift-json-api/wiki/Futures). This makes it easy to chain requests and respond to success or failure.
 
 The returned futures contain one or multiple resources and an optional object containing metadata about the response.
 
