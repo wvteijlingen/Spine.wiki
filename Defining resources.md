@@ -14,7 +14,7 @@ You need to specify the attributes that must be persisted using an array of `Res
 type | usage
 -----|------
 Property | A regular attribute that can be serialized by NSJSONSerialization. E.g. a String or NSNumber.
-Date     | A NSDate attribute. These will be serialized and deserialized using ISO 8601.
+Date     | An NSDate attribute. These will be serialized and deserialized using ISO 8601.
 ToOne    | A to-one relationship to another resource.
 ToMany   | A to-many relationship to other resources.
 
