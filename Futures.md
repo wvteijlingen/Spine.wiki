@@ -19,10 +19,10 @@ Sometimes you want to traverse a tree of related resources. For example: you fir
 An example of the above situation would look like this:
 
 ```swift
-Post.fetchOne("1").flatMap { resource, meta -> Future<Resources, Meta?> in
-    return resource.findRelated("comments")
-}.flatMap { resources, meta -> Future<Resources, Meta?> in
-    return resources.first!.findRelated("author")
+Post.fetchOne("1").flatMap { resource, meta in
+    resource.findRelated("comments")
+}.flatMap { resources, meta in
+    resources.first!.findRelated("author")
 }.onSuccess {resources, meta in
     let author = resources.first as Author
     println("Successfully loaded author")
