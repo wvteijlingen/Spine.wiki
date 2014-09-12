@@ -22,7 +22,7 @@ ToMany   | A to-many relationship to other resources.
 Each resource class must be registered using the `registerType` function. For example, registering the Post class: `api.registerType(Post.self)`.
 
 ## Example
-```
+```swift
 class Post: Resource {
 	var title: String?
 	var body: String?
