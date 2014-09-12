@@ -14,7 +14,7 @@ Post.fetchOne("1").onSuccess { resource, meta in
 ## Chaining fetch requests using futures
 Sometimes you want to traverse a tree of related resources. For example: you first need to fetch a post, then its comments, then the author of the first comment. Instead of nesting three fetch requests you can use futures to chain these requests. This has several advances over nesting:
 * It cleans up your code and avoids 'callback pyramids'
-* It allows you to have one error handler that will be called when one of the requests fail
+* It allows you to have one error handler that will be called when one of the requests fails
 
 An example of the above situation would look like this:
 
@@ -23,7 +23,7 @@ Post.fetchOne("1").flatMap { resource, meta in
     resource.findRelated("comments")
 }.flatMap { resources, meta in
     resources.first!.findRelated("author")
-}.onSuccess {resources, meta in
+}.onSuccess { resources, meta in
     let author = resources.first as Author
     println("Successfully loaded author")
 }.onFailure { error in
