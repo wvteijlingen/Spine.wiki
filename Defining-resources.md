@@ -10,7 +10,7 @@ To configure the resource type, override the computed variable `resourceType`, a
 ### Configuring the resource attributes
 You need to specify the attributes that must be persisted using an array of `ResourceAttribute` structs. These attributes are used when turning a JSON response into Resource instances and vice versa. The name of each attribute corresponds to a variable on your resource class. This variable **must** be specified as optional. By default, the key in the JSON will be the same as your attribute name. You can specify a different key by using `ResourceAttribute(type: representationName:)`.
 
-### Attribute types
+#### Attribute types
 type | usage
 -----|------
 Property | A regular attribute that can be serialized by NSJSONSerialization. E.g. a String or NSNumber.
