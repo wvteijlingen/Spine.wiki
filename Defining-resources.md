@@ -24,9 +24,9 @@ Each resource class must be registered using the `registerType` function. For ex
 ## Example
 ```swift
 class Post: Resource {
-	var title: String?
-	var body: String?
-	var author: User?
+	dynamic var title: String?
+	dynamic var body: String?
+	dynamic var author: User?
 	override var resourceType: String {
 		return "posts"
 	}
