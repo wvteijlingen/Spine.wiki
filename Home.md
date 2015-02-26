@@ -5,7 +5,8 @@ Welcome to the swift-json-api wiki!
 * Patch operations are not supported. Saving uses POST or PUT.
 
 ## Configuration
-* [[Resources and attribute types|Defining-resources]]
+* [[Defining resources|Defining-resources]]
+* [[Field types|Field-types]]
 
 ## Using swift-json-api
 * [[Fetching resources|Fetching-resources]]
