@@ -22,3 +22,18 @@ To many relationships are mapped to LinkedResourceCollection objects.
 Custom field types can be created by subclassing `Attribute`. A custom attribute type must have a registered transformer that handles serialization and deserialization.
 
 Transformers are registered using the `registerTransformer` method. A transformer is a class or struct that implements the `Transformer` protocol.
+
+### Example: Roman Numeral field
+public class RomanNumeralAttribute: Attribute { }
+
+struct RomanNumeralTransformer: Transformer {
+	func deserialize(value: String, attribute: RomanNumeralAttribute) -> AnyObject {
+		let integerRepresentation: NSNumber = // Magic...
+		return integerRepresentation
+	}
+	
+	func serialize(value: NSURL, attribute: RomanNumeralAttribute) -> AnyObject {
+		let romanRepresentation: String = // Magic...
+		return romanRepresentation
+	}
+}
