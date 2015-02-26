@@ -24,6 +24,7 @@ Custom field types can be created by subclassing `Attribute`. A custom attribute
 Transformers are registered using the `registerTransformer` method. A transformer is a class or struct that implements the `Transformer` protocol.
 
 ### Example: Roman Numeral field
+```swift
 public class RomanNumeralAttribute: Attribute { }
 
 struct RomanNumeralTransformer: Transformer {
@@ -37,3 +38,6 @@ struct RomanNumeralTransformer: Transformer {
 		return romanRepresentation
 	}
 }
+
+spine.registerTransformer(RomanNumeralTransformer())
+```
