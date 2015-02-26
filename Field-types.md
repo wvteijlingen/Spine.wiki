@@ -33,7 +33,7 @@ struct RomanNumeralTransformer: Transformer {
 		return integerRepresentation
 	}
 	
-	func serialize(value: NSURL, attribute: RomanNumeralAttribute) -> AnyObject {
+	func serialize(value: NSNumber, attribute: RomanNumeralAttribute) -> AnyObject {
 		let romanRepresentation: String = // Magic...
 		return romanRepresentation
 	}
