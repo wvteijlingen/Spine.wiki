@@ -7,17 +7,10 @@ Each resource has a resource type, which is always in plural form. This type is 
 
 To configure the resource type, override the computed variable `resourceType`, and return the type in plural form.
 
-### Configuring the resource attributes
-You need to specify the attributes that must be persisted using an array of `Attribute`s. These attributes are used when turning a JSON response into resources instances and vice versa. The name of each attribute corresponds to a variable on your resource class. This variable **must** be specified as optional. By default, the key in the JSON will be the same as your attribute name. You can specify a different key by using `serializeAs(name: String)`.
+### Configuring the resource fields
+You need to specify the fields that must be persisted using an array of `Attribute`s. These attributes are used when turning a JSON response into resources instances and vice versa. The name of each attribute corresponds to a variable on your resource class. This variable **must** be specified as optional. By default, the key in the JSON will be the same as your attribute name. You can specify a different key by using `serializeAs(name: String)`.
 
-#### Attribute classes
-class | usage
-------|------
-PropertyAttribute | A regular attribute that can be serialized by NSJSONSerialization. E.g. a String or NSNumber.
-URLAttribute | An NSURL attribute. Optional baseURL can be given in its constructor.
-DateAttribute | An NSDate attribute. These default to ISO 8601, but a different format can be given in its constructor.
-ToOneAttribute | A to-one relationship to another resource. The linked type must be given in its constructor.
-ToManyAttribute | A to-many relationship to other resources. The linked type must be given in its constructor.
+See [[Field types|Field-types]] for a list of built in field types.
 
 ## Registering resources
 Each class must be registered using a factory method. This is done using the `registerResource` method.
