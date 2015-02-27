@@ -12,5 +12,8 @@ Welcome to the swift-json-api wiki!
 * [[Fetching resources|Fetching-resources]]
 * [[Saving and deleting resources|Saving-and-deleting-resources]]
 
+## Customizing
+* [[Using custom filter strategies|Custom-filter-strategies]]
+
 ## Advanced
 * [Understanding the Serializer](https://github.com/wvteijlingen/Spine/wiki/The-serializer)
