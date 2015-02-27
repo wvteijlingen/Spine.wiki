@@ -13,5 +13,4 @@ Welcome to the swift-json-api wiki!
 * [[Saving and deleting resources|Saving-and-deleting-resources]]
 
 ## Advanced
-* Using a custom HTTP client
 * [Understanding the Serializer](https://github.com/wvteijlingen/Spine/wiki/The-serializer)
