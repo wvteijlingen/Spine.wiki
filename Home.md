@@ -11,7 +11,6 @@ Welcome to the swift-json-api wiki!
 ## Using swift-json-api
 * [[Fetching resources|Fetching-resources]]
 * [[Saving and deleting resources|Saving-and-deleting-resources]]
-* [[Paginating fetch requests|Paginating-fetch-requests]]
 
 ## Advanced
 * Using a custom HTTP client
