@@ -11,10 +11,11 @@ Welcome to the swift-json-api wiki!
 ## Using swift-json-api
 * [[Fetching resources|Fetching-resources]]
 * [[Saving and deleting resources|Saving-and-deleting-resources]]
+* [[Handling errors|Errors]]
 
 ## Customizing
 * [[Using custom filter strategies|Custom-filter-strategies]]
 * [[Setting HTTP headers|HTTP-headers]]
 
 ## Advanced
-* [Understanding the Serializer](https://github.com/wvteijlingen/Spine/wiki/The-serializer)
+* [[Understanding the Serializer|The-serializer]]
