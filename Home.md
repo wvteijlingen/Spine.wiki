@@ -8,7 +8,7 @@ Welcome to the swift-json-api wiki!
 * [[Defining resources|Defining-resources]]
 * [[Field types|Field-types]]
 
-## Using swift-json-api
+## Using Spine
 * [[Fetching resources|Fetching-resources]]
 * [[Saving and deleting resources|Saving-and-deleting-resources]]
 * [[Handling errors|Errors]]
