@@ -14,6 +14,7 @@ Welcome to the swift-json-api wiki!
 
 ## Customizing
 * [[Using custom filter strategies|Custom-filter-strategies]]
+* [[Setting HTTP headers|HTTP-headers]]
 
 ## Advanced
 * [Understanding the Serializer](https://github.com/wvteijlingen/Spine/wiki/The-serializer)
