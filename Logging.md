@@ -7,7 +7,7 @@ Spine.setLogLevel(.Warning, .Serializing)
 ```
 
 ## Log domains
-* Spine: The main Spine component
+* Spine: The main Spine component.
 * Networking: The networking component, requests, responses etc.
 * Serializing: The (de)serializing component.
 
