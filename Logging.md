@@ -10,3 +10,10 @@ Spine.setLogLevel(.Warning, .Serializing)
 * Spine: The main Spine component
 * Networking: The networking component, requests, responses etc.
 * Serializing: The (de)serializing component.
+
+## Log levels
+* Debug
+* Info
+* Warning
+* Error
+* None
