@@ -1,9 +1,9 @@
 Spine comes with a very rudimentary logging system. Each logging domain can be configured with a certain log level:
 
 ```swift
-Spine.setLogLevel(.Debug, .Spine)
-Spine.setLogLevel(.Info, .Networking)
-Spine.setLogLevel(.Warning, .Serializing)
+Spine.setLogLevel(.Debug, forDomain: .Spine)
+Spine.setLogLevel(.Info, forDomain: .Networking)
+Spine.setLogLevel(.Warning, forDomain: .Serializing)
 ```
 
 ## Log domains
