@@ -7,11 +7,8 @@
 * [[Field types|Field-types]]
 
 ## Using Spine
-* [[Saving and deleting resources|Saving-and-deleting-resources]]
 * [[Logging|Logging]]
 * [[Handling errors|Errors]]
-
-## Customizing
 * [[Using custom filter strategies|Custom-filter-strategies]]
 * [[Setting HTTP headers|HTTP-headers]]
 
