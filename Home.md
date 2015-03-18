@@ -7,7 +7,6 @@
 * [[Field types|Field-types]]
 
 ## Using Spine
-* [[Fetching resources|Fetching-resources]]
 * [[Saving and deleting resources|Saving-and-deleting-resources]]
 * [[Logging|Logging]]
 * [[Handling errors|Errors]]
