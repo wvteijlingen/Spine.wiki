@@ -6,14 +6,17 @@ You can add a custom filter strategy by subclassing the built in `Router` class 
 In this example, a switch statement is used to add a 'not equal filer in the form of `?filter[key]=!value`.
 
 ```swift
-public func queryItemForFilter(filter: NSComparisonPredicate) -> NSURLQueryItem {
-    switch filter.predicateOperatorType {
-    case .EqualToPredicateOperatorType:
-        return NSURLQueryItem(name: "filter[\(filter.leftExpression.keyPath)]", value: "\(filter.rightExpression.constantValue)")
-    case .NotEqualToPredicateOperatorType:
-        return NSURLQueryItem(name: "filter[\(filter.leftExpression.keyPath)]", value: "!\(filter.rightExpression.constantValue)")
-    default:
-        assertionFailure("Not supported")
-    }
+class CustomRouter: Router {
+	override func queryItemForFilter(filter: NSComparisonPredicate) -> NSURLQueryItem {
+		switch filter.predicateOperatorType {
+		case .NotEqualToPredicateOperatorType:
+			return NSURLQueryItem(name: "filter[\(filter.leftExpression.keyPath)]", value: "!\(filter.rightExpression.constantValue)")
+		default:
+			return super.queryItemForFilter(filter)
+		}
+	}
 }
+
+let baseURL = NSURL(string: "http://api.example.com/v1")
+let spine = Spine(baseURL: baseURL, router: CustomRouter())
 ```
