@@ -6,6 +6,8 @@ Spine.setLogLevel(.Info, forDomain: .Networking)
 Spine.setLogLevel(.Warning, forDomain: .Serializing)
 ```
 
+These levels are global, meaning they apply to all instances of Spine.
+
 ## Log domains
 * Spine: The main Spine component.
 * Networking: The networking component, requests, responses etc.
