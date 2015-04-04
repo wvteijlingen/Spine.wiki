@@ -9,7 +9,8 @@
 ## Using Spine
 * [[Logging|Logging]]
 * [[Handling errors|Errors]]
-* [[Using custom filter strategies|Custom-filter-strategies]]
+* [[Custom filter strategies|Custom-filter-strategies]]
+* [[Custom pagination strategies|Custom-pagination-strategies]]
 * [[Setting HTTP headers|HTTP-headers]]
 
 ## Advanced
