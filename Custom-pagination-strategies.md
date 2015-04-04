@@ -15,7 +15,7 @@ public struct CursorBasedPagination: QueryPagination {
 }
 ```
 
-```
+```swift
 class CustomRouter: Router {
 	override func queryItemsForPagination(pagination: QueryPagination) -> [NSURLQueryItem] {
 		if let cursorPagination = pagination as? CursorBasedPagination {
