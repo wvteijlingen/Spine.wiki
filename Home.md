@@ -4,7 +4,6 @@
 
 ## Using Spine
 * [[Logging|Logging]]
-* [[Handling errors|Errors]]
 * [[Custom filter strategies|Custom-filter-strategies]]
 * [[Custom pagination strategies|Custom-pagination-strategies]]
 * [[Customizing the network client|Customizing-the-network-client]]
