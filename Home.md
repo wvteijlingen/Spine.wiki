@@ -1,7 +1,3 @@
-## Requirements and caveats
-* For sideloading to work, the server **must** support the `include` query parameter.
-* Patch operations are not supported. Saving uses POST or PUT.
-
 ## Configuration
 * [[Defining resources|Defining-resources]]
 * [[Field types|Field-types]]
