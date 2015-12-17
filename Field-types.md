@@ -1,8 +1,8 @@
 ## Built in field types
 Spine comes out of the box with a few field types:
 
-### PropertyAttribute
-A property attribute is a regular attribute that can be serialized by NSJSONSerialization. E.g. a String or NSNumber.
+### Attribute
+An attribute is a regular attribute that can be serialized by NSJSONSerialization. E.g. a String or NSNumber.
 
 ### URLAttribute
 An url attribute corresponds to an NSURL variable. These are represented by strings in the JSON document. You can instantiate it with a baseURL, in which case Spine will expand relative URLs from the JSON relative to the given baseURL. Absolute URLs will be left as is.
@@ -18,8 +18,8 @@ A to-many relationship corresponds to a collection of other resources. You must 
 
 To many relationships are mapped to LinkedResourceCollection objects.
 
-## Custom field types
-Custom field types can be created by subclassing `Attribute`. A custom attribute type must have a registered transformer that handles serialization and deserialization.
+## Custom attribute types
+Custom attribute types can be created by subclassing `Attribute`. A custom attribute type must have a registered transformer that handles serialization and deserialization.
 
 Transformers are registered using the `registerTransformer` method. A transformer is a class or struct that implements the `Transformer` protocol.
 
